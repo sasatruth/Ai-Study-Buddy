@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "369565743628",
+    "project_id": "ai-study-buddy-a4d23",
+    "storage_bucket": "ai-study-buddy-a4d23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369565743628:android:e13bb963bda9d4955bcc29",
+        "android_client_info": {
+          "package_name": "com.company.aistudybuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxLEhSZb--kE_I62b_iW50MnJ2kR9F6oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369565743628:android:a6edc034194c25d65bcc29",
+        "android_client_info": {
+          "package_name": "com.example.ai_study_buddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxLEhSZb--kE_I62b_iW50MnJ2kR9F6oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
